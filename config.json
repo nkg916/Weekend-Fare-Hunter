@@ -1,0 +1,15 @@
+{
+  "origin": "DFW",
+  "weeks_ahead": 8,
+  "stops": 2,
+  "max_duration_minutes": 480,
+  "currency": "USD",
+  "adults": 1,
+  "baseline_min_samples": 8,
+  "min_drop_pct": 30,
+  "min_saving_usd": 40,
+  "cold_start_cap_usd": 100,
+  "max_alerts_per_run": 8,
+  "history_days": 180,
+  "claude_model": "claude-sonnet-5-5"
+}
