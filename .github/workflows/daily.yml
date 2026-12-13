@@ -1,7 +1,7 @@
 name: Weekend fare hunter
 on:
   schedule:
-    - cron: "0 13 * * *"   # daily, ~7am Central
+   - cron: "0 13 */3 * *"   # every 3 days, ~7am Central
   workflow_dispatch: {}      # lets you run it manually from the Actions tab
 
 permissions:
